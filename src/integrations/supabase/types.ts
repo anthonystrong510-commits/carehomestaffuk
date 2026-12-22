@@ -18,17 +18,18 @@ export type Database = {
         Row: {
           key: string
           updated_at: string
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           key?: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -61,6 +62,7 @@ export type Database = {
           submitted_at: string
           visa_status: string
         }
+        ComputedFields: never
         Insert: {
           application_type?: string
           cover_letter?: string
@@ -143,6 +145,7 @@ export type Database = {
           updated_at: string
           whatsapp_contact: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           created_at?: string
@@ -184,6 +187,7 @@ export type Database = {
           name: string
           subject: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -215,6 +219,7 @@ export type Database = {
           subject: string
           success: boolean
         }
+        ComputedFields: never
         Insert: {
           application_id?: string | null
           attachment_filename?: string | null
@@ -274,6 +279,7 @@ export type Database = {
           valid_through: string | null
           visa_sponsorship: boolean
         }
+        ComputedFields: never
         Insert: {
           city?: string
           company_logo_url?: string
@@ -330,6 +336,7 @@ export type Database = {
           description: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string
           description?: string
